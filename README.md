@@ -23,6 +23,7 @@
 </p>
 
 ### 周刊日志
+- [前端技术双周刊第 103 期](https://searchfeed.github.io/weekly/2026-12-31)
 - [前端技术双周刊第 102 期](https://searchfeed.github.io/weekly/2026-12-17)
 - [前端技术双周刊第 101 期](https://searchfeed.github.io/weekly/2026-12-4)
 - [前端技术双周刊第 100 期](https://searchfeed.github.io/weekly/2026-11-20)
